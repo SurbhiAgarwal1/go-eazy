@@ -162,12 +162,31 @@ Technical Writers
 
 ## Getting Started
 
-1. Fork the repository
-2. Clone it
-3. Install dependencies
-4. Create a new branch
-5. Make changes
-6. Submit a Pull Request
+1. **Fork the repository** (Click the Fork button at the top right)
+2. **Clone it**
+```bash
+git clone https://github.com/YOUR-USERNAME/go-eazy.git
+cd go-eazy
+```
+3. **Install dependencies**
+```bash
+npm install
+```
+4. **Create a new branch**
+```bash
+git checkout -b feature/your-feature-name
+```
+5. **Start the development server**
+```bash
+npm run dev
+```
+6. **Make changes, commit, and push**
+```bash
+git add .
+git commit -m "feat: added an awesome feature"
+git push origin feature/your-feature-name
+```
+7. **Submit a Pull Request** on GitHub!
 
 Happy Contributing ❤️
 
